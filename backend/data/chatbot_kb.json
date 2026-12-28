@@ -1,0 +1,133 @@
+{
+  "suggested_questions": [
+    "What are the hospital visiting hours and services?",
+    "Which departments are available at MediSmart?",
+    "How do I book an appointment?",
+    "How can I cancel or reschedule my appointment?",
+    "What does Hemoglobin or Glucose mean in a lab report?",
+    "What are good daily wellness and sleep habits?"
+  ],
+  "emergency_keywords": [
+    "chest pain",
+    "heart attack",
+    "shortness of breath",
+    "difficulty breathing",
+    "cant breathe",
+    "can't breathe",
+    "unconscious",
+    "severe bleeding",
+    "stroke",
+    "seizure",
+    "suicide",
+    "overdose",
+    "emergency"
+  ],
+  "emergency_reply": "URGENT NOTICE: If you or someone nearby is experiencing severe or life-threatening symptoms (such as chest pain, difficulty breathing, severe bleeding, or loss of consciousness), please call your local emergency number (e.g., 108 / 112 / 911) or go to the nearest emergency room immediately. MediSmart's assistant cannot handle medical emergencies.",
+  "fallback_reply": "I'm not sure I have an exact answer for that. I can help with hospital information, departments, doctor specializations, appointment booking or cancellation, common lab terminology, and general wellness tips. For personal medical advice, diagnosis, or prescriptions, please book a consultation with a qualified doctor.",
+  "intents": [
+    {
+      "id": "greeting",
+      "category": "Greeting",
+      "keywords": ["hi", "hello", "hey", "good morning", "good afternoon", "good evening", "help", "who are you"],
+      "patterns": [
+        "hello",
+        "hi there",
+        "good morning",
+        "what can you help me with"
+      ],
+      "reply": "Hello! I am the MediSmart Healthcare Assistant. I can help you with hospital hours, clinic departments, doctor specializations, booking or cancelling appointments, explaining lab terms, and general wellness tips. Please note that I do not diagnose conditions or prescribe medications."
+    },
+    {
+      "id": "hospital_info",
+      "category": "Hospital Information",
+      "keywords": ["hospital", "hours", "timing", "open", "location", "address", "contact", "phone", "services"],
+      "patterns": [
+        "what are the hospital hours",
+        "when is the clinic open",
+        "hospital information and contact details",
+        "what services does medismart provide"
+      ],
+      "reply": "MediSmart Outpatient Clinic is open Monday through Saturday from 9:00 AM to 5:30 PM. We provide specialist consultations, digital lab report tracking, lifestyle health monitoring, and billing & insurance support. You can manage everything directly from your Patient Portal."
+    },
+    {
+      "id": "departments",
+      "category": "Departments",
+      "keywords": ["department", "departments", "cardiology", "dermatology", "orthopedics", "neurology", "pediatrics", "general"],
+      "patterns": [
+        "which departments are available",
+        "list of hospital departments",
+        "what medical departments do you have"
+      ],
+      "reply": "MediSmart supports multiple clinical departments including Cardiology (heart & blood pressure), Dermatology (skin & allergies), Orthopedics (bones & joints), Neurology (brain & nerves), General Practice (primary care), Pediatrics, and Gynecology."
+    },
+    {
+      "id": "specializations",
+      "category": "Doctor Specialization",
+      "keywords": ["specialist", "specialization", "cardiologist", "dermatologist", "orthopedic", "neurologist", "which doctor", "who should i see"],
+      "patterns": [
+        "which doctor should i see",
+        "what does a cardiologist treat",
+        "doctor specialization information",
+        "who treats skin or heart issues"
+      ],
+      "reply": "Choosing a specialist depends on your concern: Cardiologists focus on heart and blood pressure care; Dermatologists treat skin, hair, and allergy concerns; Orthopedics handle bone, joint, and muscle pain; Neurologists evaluate headaches and nerve symptoms; and General Practitioners handle routine checkups and initial evaluations."
+    },
+    {
+      "id": "booking",
+      "category": "Appointment Booking",
+      "keywords": ["book", "booking", "schedule", "appointment", "slot", "availability", "reserve"],
+      "patterns": [
+        "how do i book an appointment",
+        "schedule a doctor visit",
+        "check doctor availability",
+        "join waiting list"
+      ],
+      "reply": "To book an appointment, open 'Book Appointment' in the sidebar, search by doctor name or specialization, pick a date to view real-time available slots, and confirm. If all slots are taken, you can click 'Join Waitlist' for that date to be notified if a slot opens up."
+    },
+    {
+      "id": "cancellation",
+      "category": "Cancellation & Rescheduling",
+      "keywords": ["cancel", "cancellation", "reschedule", "change time", "postpone", "miss"],
+      "patterns": [
+        "how can i cancel my appointment",
+        "how do i reschedule an appointment",
+        "change my appointment date or time"
+      ],
+      "reply": "You can cancel or reschedule any upcoming appointment from 'My Appointments'. Click 'Reschedule' to choose a new available slot, or 'Cancel' to free the slot (which automatically notifies patients on the waiting list)."
+    },
+    {
+      "id": "terminology_labs",
+      "category": "Medical Terminology",
+      "keywords": ["hemoglobin", "glucose", "cholesterol", "bmi", "hypertension", "hba1c", "tsh", "reference range", "terminology", "mean"],
+      "patterns": [
+        "what does hemoglobin or glucose mean",
+        "explain blood pressure and cholesterol",
+        "what is a reference range in a lab report",
+        "medical terminology explanation"
+      ],
+      "reply": "Common lab & clinical terms: Hemoglobin carries oxygen in red blood cells; Fasting Glucose measures blood sugar after fasting; Cholesterol reflects blood lipids; TSH checks thyroid function; and Reference Range is the typical healthy interval printed by the lab. Use 'Report Analyzer' to view your own values alongside your doctor's review."
+    },
+    {
+      "id": "wellness",
+      "category": "Health & Wellness",
+      "keywords": ["wellness", "health", "sleep", "steps", "exercise", "water", "hydration", "diet", "heart rate", "stress"],
+      "patterns": [
+        "what are good daily wellness and sleep habits",
+        "how many steps and hours of sleep are recommended",
+        "general health and wellness tips"
+      ],
+      "reply": "General wellness guidelines for adults: aim for 7–9 hours of sleep per night, 7,000–10,000 daily steps or 150 minutes of moderate weekly activity, regular hydration, and a balanced diet rich in whole foods. You can log your steps, sleep, and resting heart rate in the 'Lifestyle Tracker' to monitor your trend."
+    },
+    {
+      "id": "symptom_guidance",
+      "category": "General Symptom Guidance",
+      "keywords": ["fever", "headache", "cough", "cold", "pain", "rash", "tired", "fatigue", "nausea"],
+      "patterns": [
+        "i have a headache or fever",
+        "what should i do for a cough or pain",
+        "feeling unwell"
+      ],
+      "reply": "I cannot diagnose symptoms or prescribe medication. For mild, non-urgent symptoms like a mild headache, low-grade fever, or cough, rest and hydration are helpful while monitoring how you feel. If symptoms persist, worsen, or concern you, please book an appointment with a General Practitioner or specialist."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "dataset": {
+    "total_rows": 50000,
+    "total_columns": 15,
+    "duplicates_removed": 0,
+    "missing_values": {
+      "insurance_type": 10108
+    },
+    "no_show_rate": 0.1394
+  },
+  "train_size": 40000,
+  "test_size": 10000,
+  "selected_model": "Logistic Regression",
+  "models": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.7003,
+      "precision": 0.2753,
+      "recall": 0.7044,
+      "f1_score": 0.3959,
+      "roc_auc": 0.7737,
+      "confusion_matrix": [
+        [
+          6021,
+          2585
+        ],
+        [
+          412,
+          982
+        ]
+      ]
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.6899,
+      "precision": 0.2635,
+      "recall": 0.6822,
+      "f1_score": 0.3802,
+      "roc_auc": 0.749,
+      "confusion_matrix": [
+        [
+          5948,
+          2658
+        ],
+        [
+          443,
+          951
+        ]
+      ]
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.7245,
+      "precision": 0.2831,
+      "recall": 0.637,
+      "f1_score": 0.392,
+      "roc_auc": 0.7662,
+      "confusion_matrix": [
+        [
+          6357,
+          2249
+        ],
+        [
+          506,
+          888
+        ]
+      ]
+    }
+  ],
+  "global_feature_importance": [
+    {
+      "feature": "reminder_response",
+      "importance": 0.2845
+    },
+    {
+      "feature": "lead_time",
+      "importance": 0.1606
+    },
+    {
+      "feature": "attendance_ratio",
+      "importance": 0.1285
+    },
+    {
+      "feature": "distance_to_clinic",
+      "importance": 0.0964
+    },
+    {
+      "feature": "past_no_shows",
+      "importance": 0.0817
+    },
+    {
+      "feature": "age",
+      "importance": 0.0651
+    },
+    {
+      "feature": "day_of_week",
+      "importance": 0.0382
+    },
+    {
+      "feature": "total_past_appointments",
+      "importance": 0.0358
+    },
+    {
+      "feature": "doctor_specialty",
+      "importance": 0.0334
+    },
+    {
+      "feature": "time_of_day",
+      "importance": 0.0246
+    },
+    {
+      "feature": "gender",
+      "importance": 0.0179
+    },
+    {
+      "feature": "insurance_type",
+      "importance": 0.0167
+    },
+    {
+      "feature": "is_first_appointment",
+      "importance": 0.0164
+    }
+  ]
+}

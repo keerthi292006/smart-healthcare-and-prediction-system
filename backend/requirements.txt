@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+email-validator
+sqlalchemy
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+joblib
+scikit-learn
+pandas
+apscheduler
+pymupdf
+reportlab
